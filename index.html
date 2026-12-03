@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danil Taranenko | Cybersecurity student portfolio</title>
+  <meta name="description" content="Portfolio of Danil Taranenko, Information Security student (SIS-2618): traffic analysis in Wireshark, Suricata IDS rules, SQL and web projects.">
+  <meta property="og:title" content="Danil Taranenko | Cybersecurity student portfolio">
+  <meta property="og:description" content="Traffic analysis, IDS rules, SQL and web projects of an Information Security student.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mond64.github.io/portfolio/">
+  <meta property="og:image" content="https://mond64.github.io/portfolio/hero.webp">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f3f6f9;
+      --text: #1d2330;
+      --muted: #4a5568;
+      --accent: #1a5f80;
+      --accent-text: #ffffff;
+      --radius: 12px;
+      --gap: 1.5rem;
+      --max: 1100px;
+      --font: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161f;
+        --surface: #1b2330;
+        --text: #e8edf3;
+        --muted: #b4c0cf;
+        --accent: #5cc8e8;
+        --accent-text: #0b1118;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--font); font-size: 1.0625rem; line-height: 1.6; color: var(--text); background: var(--bg); }
+    a { color: var(--accent); }
+    .container { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+    .site-header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--surface); z-index: 10; }
+    .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
+    .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; color: var(--text); }
+    .site-nav ul { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+    .site-nav a { text-decoration: none; font-weight: 600; }
+
+    .hero .container { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; padding-block: 3rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 1rem; }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 1rem; }
+    h3 { font-size: 1.25rem; margin: .75rem 0 .5rem; }
+    .lead { font-size: 1.2rem; color: var(--muted); max-width: 60ch; }
+    .btn { display: inline-block; padding: .75rem 1.4rem; border-radius: var(--radius); background: var(--accent); color: var(--accent-text); font-weight: 700; text-decoration: none; margin-right: .75rem; margin-top: .5rem; }
+    .btn--ghost { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+    img { max-width: 100%; height: auto; display: block; border-radius: var(--radius); }
+
+    section { padding-block: 3rem; }
+    section:nth-of-type(even) { background: var(--surface); }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--gap); list-style: none; padding: 0; }
+    .skills li { background: var(--bg); border-radius: var(--radius); padding: 1rem 1.2rem; border-left: 4px solid var(--accent); }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); }
+    .project { background: var(--surface); border-radius: var(--radius); padding: 1rem; }
+    .project p { margin: 0; color: var(--muted); }
+    .contact p { max-width: 70ch; }
+    .site-footer { padding-block: 2rem; text-align: center; color: var(--muted); font-size: .95rem; }
+
+    @media (max-width: 760px) {
+      .hero .container, .projects { grid-template-columns: 1fr; }
+      .site-header .container { flex-direction: column; align-items: flex-start; padding-block: .75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top"><img src="logo.webp" alt="" width="36" height="36">Danil Taranenko</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container">
+        <div>
+          <h1 id="hero-title">Danil Taranenko, cybersecurity student</h1>
+          <p class="lead">I am an Information Security student (group SIS-2618) taking the ICT6001 course. I capture and analyse network traffic, write IDS rules, query databases with SQL and build dashboards. I am looking for an internship in a SOC or network security team.</p>
+          <a class="btn" href="#contact">Contact me</a>
+          <a class="btn btn--ghost" href="https://github.com/mond64">My GitHub</a>
+        </div>
+        <img src="hero.webp" alt="Shield with a padlock on a network background, symbol of cybersecurity" width="1000" height="750">
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title">Skills</h2>
+        <ul class="skills">
+          <li>Network traffic analysis: Wireshark, tshark, display filters</li>
+          <li>Intrusion detection: Suricata rules, alerts, eve.json logs</li>
+          <li>Databases and BI: PostgreSQL, SQL queries, Power BI dashboards</li>
+          <li>Web: HTML5, CSS (Flexbox, Grid), Figma wireframes, Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <p>Laboratory works of the ICT6001 course that show my practical skills.</p>
+        <div class="projects">
+          <article class="project">
+            <img src="project-wireshark.webp" alt="Wireshark window with captured HTTP packets, packet details and hex view" width="800" height="398" loading="lazy">
+            <h3>Lab 8: Traffic analysis in Wireshark</h3>
+            <p>Captured live traffic, applied display filters, followed TCP streams and analysed DNS, HTTP and TLS handshakes.</p>
+          </article>
+          <article class="project">
+            <img src="project-suricata.webp" alt="Console with Suricata custom rules and alerts from fast.log" width="800" height="438" loading="lazy">
+            <h3>Lab 8: Suricata IDS rules</h3>
+            <p>Installed Suricata with Npcap, wrote custom rules for ICMP, DNS and HTTP and checked the alerts in fast.log and eve.json.</p>
+          </article>
+          <article class="project">
+            <img src="project-tshark-sheets.webp" alt="Google Sheets table with packet fields exported by tshark and a top-10 destinations query" width="800" height="502" loading="lazy">
+            <h3>Traffic statistics: tshark + Google Sheets</h3>
+            <p>Exported packet fields with tshark to CSV and analysed the captured traffic in Google Sheets with filters and summaries.</p>
+          </article>
+          <article class="project">
+            <img src="project-figma.webp" alt="Figma canvas with desktop and mobile wireframes of this portfolio" width="800" height="337" loading="lazy">
+            <h3>Lab 9: Portfolio wireframe in Figma</h3>
+            <p>Planned the audience, goals and sitemap of this site and drew desktop and mobile wireframes before building it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <p>Want to offer an internship or discuss a project? Leave a message in the contact form and I will reply by e-mail within two working days.</p>
+        <p><strong>Privacy notice:</strong> the form collects only your name, e-mail and message. The data is stored in the site owner's Google Forms account, is used only to answer you, is not shared with third parties and is deleted 6 months after the reply.</p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd2FRIpbg8AMBvjuvcS0_TVprIIpt_BHm4YGrabNF4m1l1HNw/viewform">Open the contact form</a>
+        <a class="btn btn--ghost" href="https://sites.google.com/view/danil-taranenko">Google Sites version</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Danil Taranenko, group SIS-2618. Hand-written HTML and CSS, hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>
